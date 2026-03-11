@@ -1,4 +1,4 @@
-# Activity 1 – Cloud Computing
+# Activity 2 – Cloud Computing
 
 ## Requirements
 
@@ -24,7 +24,7 @@ copy .env_example .env
 Clone the repository:
 
 ```
-git clone https://github.com/Butterich/Actividad_1_Cloud_Computing.git
+git clone https://github.com/Butterich/Actividad_2_Cloud_Computing.git
 cd Actividad_1_Cloud_Computing
 ```
 
@@ -51,5 +51,29 @@ http://localhost:8000/docs
 ```
 docker compose run --rm formatter
 ```
+
+
+## New Features 
+
+This activity extends the API with authentication and file management.
+
+### Authentication endpoints
+
+* POST /authentication/register` – Register a new user
+* POST /authentication/login` – Login and obtain a session token
+* GET /authentication/introspect` – Validate a token
+* POST /authentication/logout` – Logout and invalidate the token
+
+### File management endpoints
+
+All file endpoints require the "Auth" header with a valid token.
+
+* GET /files` – List user files
+* POST /files` – Create a new file
+* GET /files/{id}` – Get file by ID
+* PUT /files/{id}` – Update file content or name
+* DELETE /files/{id}` – Delete a file
+* POST /files/merge` – Merge two files into a new one
+
 
 
